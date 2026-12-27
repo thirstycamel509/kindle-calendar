@@ -7812,6 +7812,28 @@ SUMMARY:Annual Leave
 UID:26A78A9C-2879-413A-AF77-8682E4722930
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261227T150715Z
+DESCRIPTION:Check you can donate - it could save you time on the day or e
+ ven a wasted journey.\nOur interactive questions cover the most common r
+ easons that prevent people donating when they attend their appointment.\
+ nVisit our 'check you can give' tool at https://my.blood.co.uk/check/0\n
+ Your next appointment to donate is on 04-Apr-27 10:10 at:\nBerkhamsted\,
+  Ashlyns School Main Hall\nChesham Road                  \nBERKHAMSTED  
+                  \nHP4 3AH .
+DTEND;TZID=Europe/London:20270404T111000
+DTSTAMP:20261227T150721Z
+DTSTART;TZID=Europe/London:20270404T101000
+LAST-MODIFIED:20261227T150715Z
+LOCATION:Berkhamsted\, Ashlyns School Main Hall\nChesham Road            
+       \nBERKHAMSTED                   \nHP4 3AH 
+SEQUENCE:0
+SUMMARY:Giving blood at Berkhamsted\, Ashlyns School Main Hall
+UID:26C4EDD6-45CB-4AF2-9D6F-FD0EFB6A0B9D
+URL;VALUE=URI:https://my.blood.co.uk/check/0
+X-APPLE-CREATOR-IDENTITY:com.nhs.giveblood
+X-APPLE-CREATOR-TEAM-IDENTITY:7ZNB7VYECV
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20180705T185718Z
 DTEND;TZID=Europe/London:20180712T200000
 DTSTAMP:20220910T201302Z
